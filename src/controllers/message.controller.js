@@ -1,3 +1,5 @@
+const mongoose = require("mongoose");
+
 //MESSAGES MODEL
 const message = require("../models/message.model");
 

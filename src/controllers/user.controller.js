@@ -32,7 +32,8 @@ const handleRegistration = async (req, res, next) => {
       message: "User is registered successfully.",
       data: {
         id:userDetails._id,
-        ...userDetails
+        name:userDetails.name,
+        email:userDetails.email
       },
       success: true,
       error: false,
